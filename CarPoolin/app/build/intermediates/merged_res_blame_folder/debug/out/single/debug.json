@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.carpooling.app-merged_res-31:/drawable_images.jpg.flat",
+        "source": "com.example.carpooling.app-main-33:/drawable/images.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\drawable_card_bg.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\drawable\\card_bg.xml"
+    },
+    {
+        "merged": "com.example.carpooling.app-merged_res-31:/layout_activity_search.xml.flat",
+        "source": "com.example.carpooling.app-main-33:/layout/activity_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\drawable_circle_bg.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\drawable\\circle_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\layout_activity_trip_details.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\layout\\activity_trip_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\layout_activity_search.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "com.example.carpooling.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.carpooling.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.carpooling.app-merged_res-31:/layout_activity_trip_details.xml.flat",
+        "source": "com.example.carpooling.app-main-33:/layout/activity_trip_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\drawable_input_bg.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\drawable\\input_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-merged_res-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Leo\\.gradle\\daemon\\8.4\\com.example.carpooling.app-main-33:\\layout\\activity_main.xml"
+    }
+]
